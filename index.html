@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cake Birthday Just For Uu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="birthday-confetti"></div>
+    <div class="pink-dots"></div>
+    <div class="container">
+      <div class="cake-container">
+        <h1 class="title">
+          🎉 HAPPY BIRTHDAY 🎉 <br> <span class="name">Akmaleh</span>! 🎉
+        </h1>
+        <p class="instruction">
+          Make a wish and blow the candle 🎂 (use your voice!)
+        </p>
+        <div class="cake">
+          <div class="layer layer-bottom"></div>
+          <div class="layer layer-middle"></div>
+          <div class="layer layer-top"></div>
+          <div class="icing"></div>
+          <div class="candle-container">
+              <div class="flame" id="flame"></div>
+               <div class="stick"></div>
+              <div class="fire-particles" id="fireParticles"></div>
+              <div class="smoke-puff" id="smokePuff"></div>
+            </div>
+          </div>
+        </div>
+        <div class="message" id="wishMessage" class="hidden">
+          Selamat bertambah usia dan sehat selalu ya !
+        </div>
+        <div class="mic-status" id="micStatus"></div>
+        
+        <!-- Tombol untuk membuka surat cinta (akan muncul setelah lilin padam) -->
+        <button id="loveLetterBtn" class="love-letter-btn hidden">💌 Baca Suratnya</button>
+      </div>
+    </div>
+    
+    <!-- Modal untuk surat cinta -->
+    <div id="loveLetterModal" class="modal hidden">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Untuk Akmaleh</h2>
+        <div class="letter-content">
+  <p>
+    Happy birthday Akmalehhh yang ke-24 tahun 🎉🤍  
+    Makin tua, semoga semakin sehattt, panjang umur, dan dilancarkan rezekinya.
+  </p>
+
+  <p>
+    Semoga selalu dikelilingi orang-orang baik dan dijauhkan dari orang jahat.  
+    Semoga ora gembengan neh 😆
+  </p>
+
+  <p>
+    Semoga semakin kuat mental dan fisiknya, usahanya juga bertambah dan semakin sukses.  
+    Semoga sabarnya sekarang ditambahi, jangan marah-marah lagi yaa 🥺
+  </p>
+
+  <p>
+    Lebih bisa menjaga sikap dan perilaku yang kurang mengenakan,  
+    dan semoga selalu menjadi anak kebanggaan orang tua dan keluarga.
+  </p>
+
+  <p>
+    Tetap jadi polisi yang baik dan amanah ya 👮‍♂️🤍  
+    Semoga wishlist-mu semua terwujud di tahun ini, aamiin yra 🤲
+  </p>
+
+  <p>
+    Aku bangga dan bahagia bisa kenal kamu.  
+    Tahun ke-tiga merayakan ultah Akmal, yeyy 🎂✨
+  </p>
+</div>
+
+      </div>
+    </div>
+    
+    <audio id="birthdaySong" src="happybirthday.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
